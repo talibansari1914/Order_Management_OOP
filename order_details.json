@@ -1,0 +1,16 @@
+[
+  {
+    "Customer Name": "Talib",
+    "Product": "Laptop",
+    "Quantity": 1,
+    "Price per unit": 50000,
+    "Total": 50000
+  },
+  {
+    "Customer Name": "Talib",
+    "Product": "Mouse",
+    "Quantity": 2,
+    "Price per unit": 800,
+    "Total": 1600
+  }
+]
